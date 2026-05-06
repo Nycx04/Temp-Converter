@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        #Box{
+            display: flex;
+            border:2px solid black;
+            height: 200px;
+            width:400px;
+            flex-direction: column;
+            justify-content: center;
+            align-items:center;
+            gap:10px;
+            opacity: 0.8;
+            border-radius:10px;
+            background-color: rgb(110, 89, 89);
+            color:black;
+            padding:10px;
+            
+        }
+        Body{
+            display: flex;
+            justify-content: center;
+            align-items:center ;
+            height: 100vh;
+            background-color: rgb(29, 114, 7);
+        }
+        #temp input {
+            height:25px;
+            border-radius:10px;
+            border:none;
+            padding:5px;
+        }
+        .converted {
+            height:30px;
+            width:100px;
+            cursor:pointer;
+            border-radius: 10px;
+            border:none;
+        }
+        .temp{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            gap:10px;
+        }
+        #button{
+            height: 27px;
+        }
+    </style>
+
+    <div id="Box">
+        TEMP CONVERTER<hr>
+        <div id="temp">
+        <form>
+    <div>
+        <input id="input" type="text" placeholder="Input Temp"> =
+        <input id="output" type="text" placeholder="Result" readonly>
+    </div>
+
+    <div class="temp">
+        <label>
+            <input type="radio" name="unit" value="c">
+            Celsius
+        </label>
+        <label>
+            <input type="radio" name="unit" value="f">
+            Fahrenheit
+        </label>
+    </div>
+
+    <div class="temp">
+        <input type="reset" class="converted" value="Reset">
+        <button id="button" type="button" onclick="Solve()" class="converted">Convert</button>
+    </div>
+        </form>
+        </div>
+    </div>
+
+
+    <script src="TempConverter.js"></script>
+</body>
+</html>
